@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { classifyNewsTitle, parseRssFeed } from './newsParser';
+import { classifyNewsTitle, parseRssFeed } from './newsParser.js';
 
 test('classifyNewsTitle detects BTC, USD, and BOTH high-impact news accurately', () => {
   const fedBtc = classifyNewsTitle('Bitcoin surges after Federal Reserve signals interest rate cut');

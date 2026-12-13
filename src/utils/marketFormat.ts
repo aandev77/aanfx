@@ -1,4 +1,4 @@
-import type { SymbolCode, Timeframe } from '../types/trading';
+import type { SymbolCode, Timeframe } from '../types/trading.js';
 
 export const SYMBOL_SPECS: Record<
   SymbolCode,

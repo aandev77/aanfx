@@ -1,13 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import type { Candle } from '../types/trading';
-import { computeIndicatorSeries, computeTechnicalSnapshot } from './indicators';
+import type { Candle } from '../types/trading.js';
+import { computeIndicatorSeries, computeTechnicalSnapshot } from './indicators.js';
 import {
   buildQuantConsistentPrediction,
   calculateFibonacci,
   computeQuantProbabilityMetrics,
   detectMarketStructure,
-} from './quantModel';
+} from './quantModel.js';
 
 function buildStructuredUptrend(count = 120): Candle[] {
   const out: Candle[] = [];

@@ -7,8 +7,8 @@ import {
   weightedMedian,
   type FundamentalLlmCandidate,
   type TechnicalLlmCandidate,
-} from './aiEnsemble';
-import type { AIAnalysisResult, QuantProbabilityMetrics, TechnicalSnapshot } from '../types/trading';
+} from './aiEnsemble.js';
+import type { AIAnalysisResult, QuantProbabilityMetrics, TechnicalSnapshot } from '../types/trading.js';
 
 const MOCK_SNAPSHOT: TechnicalSnapshot = {
   symbol: 'XAUUSD',

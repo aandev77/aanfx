@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import type { Candle } from '../types/trading';
+import type { Candle } from '../types/trading.js';
 import {
   computeManualFibLevels,
   computePositionBox,
@@ -9,7 +9,7 @@ import {
   logicalToTime,
   timeToLogical,
   type ChartDrawing,
-} from './chartDrawings';
+} from './chartDrawings.js';
 
 const SAMPLE_CANDLES: Candle[] = Array.from({ length: 20 }, (_, i) => ({
   time: 1700000000 + i * 3600,

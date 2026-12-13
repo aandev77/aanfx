@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import type { Candle } from '../types/trading';
-import { computeLiquidationHeatmapModel3 } from './liquidationHeatmap';
+import type { Candle } from '../types/trading.js';
+import { computeLiquidationHeatmapModel3 } from './liquidationHeatmap.js';
 
 test('computeLiquidationHeatmapModel3 generates grid, clusters above & below mark price, and sweeps hit levels', () => {
   const baseTime = 1765000000;

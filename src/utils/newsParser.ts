@@ -1,4 +1,4 @@
-import type { NewsCategory, NewsItem } from '../types/trading';
+import type { NewsCategory, NewsItem } from '../types/trading.js';
 
 const BTC_KEYWORDS = [
   'bitcoin',

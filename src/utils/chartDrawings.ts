@@ -1,4 +1,4 @@
-import type { Candle, SymbolCode } from '../types/trading';
+import type { Candle, SymbolCode } from '../types/trading.js';
 
 export type DrawingToolId =
   | 'cursor'

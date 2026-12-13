@@ -2,7 +2,7 @@ import type {
   Candle,
   LiquidationCluster,
   LiquidationHeatmapData,
-} from '../types/trading';
+} from '../types/trading.js';
 
 const LEVERAGE_TIERS = [
   { leverage: 100, weight: 0.22 },

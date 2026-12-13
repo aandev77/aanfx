@@ -5,8 +5,8 @@ import type {
   TechnicalBias,
   TechnicalSnapshot,
   Timeframe,
-} from '../types/trading';
-import { calculateFibonacci } from './quantModel';
+} from '../types/trading.js';
+import { calculateFibonacci } from './quantModel.js';
 
 export function calculateSMA(values: number[], period: number): (number | null)[] {
   const result: (number | null)[] = new Array(values.length).fill(null);

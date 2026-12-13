@@ -8,8 +8,8 @@ import type {
   SymbolCode,
   TechnicalSnapshot,
   Timeframe,
-} from '../types/trading';
-import { roundPrice } from './marketFormat';
+} from '../types/trading.js';
+import { roundPrice } from './marketFormat.js';
 
 export function calculateFibonacci(candles: Candle[], lookback = 96): FibonacciLevels {
   const slice = candles.slice(-lookback);

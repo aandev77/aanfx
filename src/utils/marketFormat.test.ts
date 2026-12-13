@@ -6,7 +6,7 @@ import {
   formatPrice,
   getCandleCloseInfo,
   roundPrice,
-} from './marketFormat';
+} from './marketFormat.js';
 
 test('roundPrice rounds XAUUSD and BTCUSD to 2 decimal places', () => {
   assert.equal(roundPrice('XAUUSD', 3704.286), 3704.29);

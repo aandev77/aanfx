@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import type { Candle } from '../types/trading';
+import type { Candle } from '../types/trading.js';
 import {
   calculateATR,
   calculateBollingerBands,
@@ -9,7 +9,7 @@ import {
   calculateRSI,
   calculateSMA,
   computeTechnicalSnapshot,
-} from './indicators';
+} from './indicators.js';
 
 function generateUptrendCandles(count: number, start = 2600, step = 1.5): Candle[] {
   const candles: Candle[] = [];

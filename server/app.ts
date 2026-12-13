@@ -9,22 +9,22 @@ import type {
   SymbolCode,
   TickerQuote,
   Timeframe,
-} from '../src/types/trading';
+} from '../src/types/trading.js';
 import {
   computeIndicatorSeries,
   computeTechnicalSnapshot,
-} from '../src/utils/indicators';
-import { computeLiquidationHeatmapModel3 } from '../src/utils/liquidationHeatmap';
+} from '../src/utils/indicators.js';
+import { computeLiquidationHeatmapModel3 } from '../src/utils/liquidationHeatmap.js';
 import {
   SYMBOL_SPECS,
   roundPrice,
-} from '../src/utils/marketFormat';
-import { parseRssFeed } from '../src/utils/newsParser';
+} from '../src/utils/marketFormat.js';
+import { parseRssFeed } from '../src/utils/newsParser.js';
 import {
   buildQuantConsistentPrediction,
   computeQuantProbabilityMetrics,
   shouldInvalidateOrReverseThesis,
-} from '../src/utils/quantModel';
+} from '../src/utils/quantModel.js';
 import {
   aggregateFundamentalEnsemble,
   aggregateTechnicalEnsemble,
@@ -32,7 +32,7 @@ import {
   type FundamentalLlmCandidate,
   type TechnicalDecisionCandidate,
   type TechnicalLlmCandidate,
-} from '../src/utils/aiEnsemble';
+} from '../src/utils/aiEnsemble.js';
 
 const BINANCE_INTERVALS: Record<Timeframe, string> = {
   M1: '1m',
