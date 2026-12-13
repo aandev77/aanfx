@@ -1,5 +1,5 @@
 import { RefreshCw } from 'lucide-react';
-
+import logo from '../images/logo.svg';
 export type NavTab = 'terminal' | 'heatmap' | 'fundamental' | 'indicators' | 'ai-history';
 
 interface TopNavProps {
@@ -35,6 +35,7 @@ export function TopNav({
             onClick={() => onSelectTab('terminal')}
             className="flex items-center gap-2 text-left cursor-pointer group"
           >
+            <img src={logo} alt="" className="w-8 h-8" />
             <span className="font-mono text-sm font-bold tracking-wider text-[#E6EDF3] group-hover:text-sky-400 transition-colors">
               AANFX
             </span>
